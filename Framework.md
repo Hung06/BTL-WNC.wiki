@@ -45,4 +45,5 @@
 # 6.Chạy code:
 * Mở terminal và gõ câu lệnh: php spark serve
 * Mở link localhost được hiển thị của bạn VD : http://localhost:8080
-
+# 7. Giao diện chạy code:
+![image](https://github.com/Hung06/BTL-WNC/assets/96820031/5023b1f4-42a5-4e6c-a1ec-c8cde2d47b53)
